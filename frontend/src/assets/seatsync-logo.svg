@@ -1,0 +1,69 @@
+<svg width="980" height="280" viewBox="0 0 980 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bookLeft" x1="28" y1="74" x2="122" y2="208" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FB7185"/>
+      <stop offset="1" stop-color="#E11D48"/>
+    </linearGradient>
+    <linearGradient id="bookRight" x1="224" y1="78" x2="314" y2="214" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDA4AF"/>
+      <stop offset="1" stop-color="#F43F5E"/>
+    </linearGradient>
+    <linearGradient id="seatBody" x1="78" y1="58" x2="298" y2="232" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FB7185"/>
+      <stop offset="0.55" stop-color="#F43F5E"/>
+      <stop offset="1" stop-color="#BE123C"/>
+    </linearGradient>
+    <linearGradient id="brandWord" x1="356" y1="58" x2="890" y2="192" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FB7185"/>
+      <stop offset="0.5" stop-color="#E11D48"/>
+      <stop offset="1" stop-color="#BE123C"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(170 138) rotate(90) scale(104 110)">
+      <stop stop-color="#FDA4AF" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#FDA4AF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(660 140) rotate(90) scale(86 260)">
+      <stop stop-color="#FB7185" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#FB7185" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="0" y="0" width="980" height="280" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#9F1239" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#shadow)">
+    <ellipse cx="176" cy="152" rx="118" ry="102" fill="url(#glowLeft)"/>
+    <ellipse cx="664" cy="142" rx="276" ry="96" fill="url(#glowRight)"/>
+
+    <path d="M36 90C36 80.0589 44.0589 72 54 72H76V208H54C44.0589 208 36 199.941 36 190V90Z" fill="url(#bookLeft)"/>
+    <path d="M74 82C74 72.0589 82.0589 64 92 64H116V216H92C82.0589 216 74 207.941 74 198V82Z" fill="url(#bookLeft)"/>
+
+    <path d="M250 72H272C281.941 72 290 80.0589 290 90V190C290 199.941 281.941 208 272 208H250V72Z" fill="url(#bookRight)"/>
+    <path d="M212 64H236C245.941 64 254 72.0589 254 82V198C254 207.941 245.941 216 236 216H212V64Z" fill="url(#bookRight)"/>
+
+    <path d="M128 58C91.5492 58 62 87.5492 62 124V174C62 192.778 77.2223 208 96 208H242C260.778 208 276 192.778 276 174V124C276 87.5492 246.451 58 210 58H128Z" fill="url(#seatBody)"/>
+    <path d="M115 200H138L132 236H106L115 200Z" fill="#4B5563"/>
+    <path d="M208 200H231L240 236H214L208 200Z" fill="#4B5563"/>
+
+    <rect x="96" y="108" width="146" height="86" rx="12" fill="#FFFFFF"/>
+    <rect x="108" y="120" width="28" height="28" rx="2" fill="#E11D48"/>
+    <rect x="202" y="120" width="28" height="28" rx="2" fill="#E11D48"/>
+    <rect x="108" y="154" width="28" height="28" rx="2" fill="#E11D48"/>
+    <rect x="202" y="154" width="28" height="28" rx="2" fill="#E11D48"/>
+    <rect x="114" y="126" width="16" height="16" fill="#FFF1F2"/>
+    <rect x="208" y="126" width="16" height="16" fill="#FFF1F2"/>
+    <rect x="114" y="160" width="16" height="16" fill="#FFF1F2"/>
+    <rect x="208" y="160" width="16" height="16" fill="#FFF1F2"/>
+    <rect x="146" y="120" width="8" height="8" fill="#BE123C"/>
+    <rect x="158" y="120" width="8" height="22" fill="#BE123C"/>
+    <rect x="146" y="134" width="22" height="8" fill="#BE123C"/>
+    <rect x="172" y="146" width="8" height="8" fill="#BE123C"/>
+    <rect x="146" y="158" width="8" height="22" fill="#BE123C"/>
+    <rect x="158" y="172" width="22" height="8" fill="#BE123C"/>
+    <rect x="172" y="158" width="8" height="8" fill="#BE123C"/>
+    <rect x="182" y="172" width="8" height="8" fill="#BE123C"/>
+
+    <text x="340" y="172" font-family="Inter, Poppins, Arial, sans-serif" font-size="110" font-weight="800" fill="url(#brandWord)">SeatSync</text>
+    <text x="344" y="228" font-family="Inter, Poppins, Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="8" fill="#9CA3AF">LIBRARY BOOKING</text>
+  </g>
+</svg>

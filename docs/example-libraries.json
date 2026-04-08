@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Knowledge Hub Library",
+    "address": "Road No. 36, Jubilee Hills, Hyderabad",
+    "city": "Hyderabad",
+    "lat": 17.4316,
+    "lng": 78.407,
+    "totalSeats": 40,
+    "availableSeats": 32,
+    "rating": 4.6
+  },
+  {
+    "name": "Paper & Pixel Library",
+    "address": "Gachibowli Main Road, Hyderabad",
+    "city": "Hyderabad",
+    "lat": 17.4401,
+    "lng": 78.3489,
+    "totalSeats": 48,
+    "availableSeats": 21,
+    "rating": 4.3
+  }
+]
